@@ -1,0 +1,6 @@
+{
+  "file": "data/family_b_sealed.json",
+  "sha256": "4d2c1300b0abe9055098f05d242425da4c0e64bbdc37fee14f4d331d24e69ec3",
+  "sealed_at_utc": "2026-12-11T17:36:49Z",
+  "note": "Computed before any reader, generator or rule in this repo was written. Sealing is a self-declared order of work, not an external timestamp; git history shows the commit order."
+}
