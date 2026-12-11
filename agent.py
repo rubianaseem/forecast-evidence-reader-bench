@@ -92,7 +92,7 @@ def cmd_run(a):
     log = audit.AuditLog(out / "audit.jsonl", clock=lambda: now_arg(a.now))
     log.append({"event": "run", "run_id": pk["run_id"], "packet_sha256": sha, "mode": mode, "summary": pk["summary"]})
     print(f"run {pk['run_id']} mode={mode}: {pk['summary']['findings']}")
-    print(f"packet: {out/'packet.md'}\npacket sha256: {sha}")
+    print(f"packet: {os.path.relpath(out / 'packet.md')}\npacket sha256: {sha}")
     return 0
 
 
