@@ -1,0 +1,2 @@
+# The core uses only the Python standard library (3.10+). Nothing to install.
+# The optional Anthropic path uses urllib, so it needs no SDK either.

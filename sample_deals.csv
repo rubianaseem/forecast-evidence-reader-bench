@@ -1,0 +1,11 @@
+deal_id,account,account_domain,rep_called_category,amount
+S01,Alder Ltd (synthetic),alder.example,Commit,42000
+S02,Birch Group (synthetic),birch.example,Commit,65000
+S03,Cobalt Labs (synthetic),cobalt.example,Commit,24000
+S04,Drummond Ltd (synthetic),drummond.example,Commit,90000
+S05,Elm Group (synthetic),elm.example,Commit,18000
+S06,Fenwick Labs (synthetic),fenwick.example,Best Case,120000
+S07,Garnet Ltd (synthetic),garnet.example,Commit,65000
+S08,Hollin Group (synthetic),hollin.example,Commit,42000
+S09,Ivory Labs (synthetic),ivory.example,Pipeline,24000
+S10,Juniper Ltd (synthetic),juniper.example,Commit,90000

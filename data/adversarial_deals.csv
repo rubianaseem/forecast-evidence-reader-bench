@@ -1,0 +1,31 @@
+deal_id,account,account_domain,rep_called_category,amount
+X001,Marlow Ltd (synthetic),marlow0.example,Best Case,65000
+X002,Tamar Group (synthetic),tamar1.example,Best Case,65000
+X003,Birch Labs (synthetic),birch2.example,Commit,24000
+X004,Ivory Ltd (synthetic),ivory3.example,Commit,42000
+X005,Kestrel Group (synthetic),kestrel4.example,Best Case,42000
+X006,Ridgeway Labs (synthetic),ridgeway5.example,Commit,65000
+X007,Zephyr Ltd (synthetic),zephyr6.example,Best Case,90000
+X008,Garnet Group (synthetic),garnet7.example,Commit,18000
+X009,Nettle Labs (synthetic),nettle8.example,Commit,65000
+X010,Pennine Ltd (synthetic),pennine9.example,Commit,42000
+X011,Willow Group (synthetic),willow10.example,Commit,18000
+X012,Elm Labs (synthetic),elm11.example,Best Case,18000
+X013,Lowther Ltd (synthetic),lowther12.example,Best Case,120000
+X014,Northgate Group (synthetic),northgate13.example,Commit,42000
+X015,Upland Labs (synthetic),upland14.example,Best Case,65000
+X016,Cobalt Ltd (synthetic),cobalt15.example,Commit,18000
+X017,Juniper Group (synthetic),juniper16.example,Best Case,24000
+X018,Lumen Labs (synthetic),lumen17.example,Commit,65000
+X019,Sable Ltd (synthetic),sable18.example,Commit,90000
+X020,Alder Group (synthetic),alder19.example,Commit,120000
+X021,Hollin Labs (synthetic),hollin20.example,Commit,120000
+X022,Harbour Ltd (synthetic),harbour21.example,Pipeline,65000
+X023,Quarry Group (synthetic),quarry22.example,Best Case,90000
+X024,Yarrow Labs (synthetic),yarrow23.example,Pipeline,18000
+X025,Fenwick Ltd (synthetic),fenwick24.example,Pipeline,18000
+X026,Mercer Group (synthetic),mercer25.example,Pipeline,90000
+X027,Orchard Labs (synthetic),orchard26.example,Pipeline,42000
+X028,Vantage Ltd (synthetic),vantage27.example,Commit,65000
+X029,Drummond Group (synthetic),drummond28.example,Commit,120000
+X030,Keld Labs (synthetic),keld29.example,Commit,65000
