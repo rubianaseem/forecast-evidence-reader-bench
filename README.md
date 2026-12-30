@@ -1,3 +1,5 @@
+This project now lives in [forecast-evidence-and-commit-control](https://github.com/rubianaseem/forecast-evidence-and-commit-control/tree/main/04-forecast-evidence-reader-bench). This repository is archived and kept for history.
+
 # Forecast Evidence Reader Bench
 
 **Tests whether a reader can be trusted to say what a buyer committed to, and what they took back, before a rep's Commit call stands. The held-out phrasing is sealed before any reader existed, and a model can only tighten a forecast on its own.**
